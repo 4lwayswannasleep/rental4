@@ -1,0 +1,10 @@
+com\vladislav\rental\repository\UserRepository.class
+com\vladislav\rental\config\SecurityConfig.class
+com\vladislav\rental\dto\ErrorResponse.class
+com\vladislav\rental\controller\PropertyController.class
+com\vladislav\rental\repository\PropertyRepository.class
+com\vladislav\rental\RentalApplication.class
+com\vladislav\rental\controller\LoginController.class
+com\vladislav\rental\service\CustomUserDetailsService.class
+com\vladislav\rental\entity\Property.class
+com\vladislav\rental\entity\User.class

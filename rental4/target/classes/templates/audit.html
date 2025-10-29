@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="ru">
+<head><meta charset="utf-8"><title>Audit</title></head>
+<body>
+<h2>Audit logs</h2>
+<table border="1">
+  <tr><th>id</th><th>when</th><th>user</th><th>method</th><th>path</th><th>params</th></tr>
+  <tr th:each="log : ${logs}">
+    <td th:text="${log.id}">1</td>
+    <td th:text="${log.whenCreated}">time</td>
+    <td th:text="${log.username}">user</td>
+    <td th:text="${log.method}">POST</td>
+    <td th:text="${log.path}">/x</td>
+    <td th:text="${log.params}">p</td>
+  </tr>
+</table>
+</body>
+</html>

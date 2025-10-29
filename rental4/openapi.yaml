@@ -1,0 +1,159 @@
+openapi: 3.0.1
+info:
+  title: Rental Property API
+  description: REST API для системы аренды недвижимости - Вариант 14
+  contact:
+    name: Vladislav
+  version: 1.0.0
+
+paths:
+  /api/properties:
+    get:
+      tags:
+        - properties
+      summary: Получить список всех объектов недвижимости
+      responses:
+        '200':
+          description: Успешное получение списка
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Property'
+                  
+    post:
+      tags:
+        - properties
+      summary: Создать новый объект недвижимости
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Property'
+      responses:
+        '201':
+          description: Объект успешно создан
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Property'
+        '400':
+          description: Неверный формат данных
+
+  /api/properties/{id}:
+    get:
+      tags:
+        - properties
+      summary: Получить объект недвижимости по ID
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '200':
+          description: Успешное получение объекта
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Property'
+        '404':
+          description: Объект не найден
+          
+    put:
+      tags:
+        - properties
+      summary: Обновить объект недвижимости
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Property'
+      responses:
+        '200':
+          description: Объект успешно обновлен
+        '404':
+          description: Объект не найден
+          
+    delete:
+      tags:
+        - properties
+      summary: Удалить объект недвижимости
+      parameters:
+        - name: id
+          in: path
+          required: true
+          schema:
+            type: integer
+      responses:
+        '204':
+          description: Объект успешно удален
+        '404':
+          description: Объект не найден
+
+  /api/properties/available:
+    get:
+      tags:
+        - properties
+      summary: Получить только доступные объекты недвижимости
+      responses:
+        '200':
+          description: Успешное получение списка доступных объектов
+          content:
+            application/json:
+              schema:
+                type: array
+                items:
+                  $ref: '#/components/schemas/Property'
+
+components:
+  schemas:
+    Property:
+      type: object
+      required:
+        - title
+        - address
+        - price
+        - area
+        - rooms
+      properties:
+        id:
+          type: integer
+          format: int64
+          description: Уникальный идентификатор
+        title:
+          type: string
+          description: Название объекта
+          example: "Luxury Apartment"
+        address:
+          type: string
+          description: Адрес объекта
+          example: "Central Avenue, 25"
+        price:
+          type: number
+          format: double
+          description: Стоимость аренды в месяц
+          example: 50000.0
+        area:
+          type: number
+          format: double
+          description: Площадь объекта (кв.м)
+          example: 85.0
+        rooms:
+          type: integer
+          description: Количество комнат
+          example: 3
+        available:
+          type: boolean
+          description: Доступен для аренды
+          example: true

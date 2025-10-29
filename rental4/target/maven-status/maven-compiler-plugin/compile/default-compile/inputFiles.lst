@@ -1,0 +1,16 @@
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\repository\AuditLogRepository.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\entity\AuditLog.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\service\CustomUserDetailsService.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\config\SecurityConfig.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\controller\PropertyController.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\service\AuditService.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\dto\ErrorResponse.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\repository\PropertyRepository.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\config\DataInitializer.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\controller\AuditController.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\web\AuditFilter.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\repository\UserRepository.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\entity\Property.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\controller\LoginController.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\RentalApplication.java
+C:\Users\katashov\Desktop\serverslessons\rental4\src\main\java\com\vladislav\rental\entity\User.java
